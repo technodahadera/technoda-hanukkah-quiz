@@ -496,7 +496,7 @@ function showRound(screen,isHost) {
     }
     if (q.kind === 'images') {
       const img = node('img');
-      img.alt = choice + ' — ' + ['אזור עור אחיד','אזור עור עם נקודה כהה אחת','אזור עור עם נקודות קטנות רבות בגוון חום בהיר','אזור עור עם קווים בהירים'][i];
+      img.alt = choice;
       img.src = skinSamples[i];
       answer.append(img);
     } else {
